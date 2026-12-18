@@ -1,12 +1,12 @@
 cask "arclio" do
-  version "0.5.1"
+  version "0.5.2"
 
   on_arm do
-    sha256 "b87dae436aa9bb839c6fd37291ae0695fa7f4bbe6be8e9450d1309d87004a34c"
+    sha256 "7789b5ed233d13037d2a1a1f8ccd45c3052b069e984108b2d047a9aaef804e62"
     url "https://github.com/kemzang/Arclio/releases/download/v#{version}/Arclio-mac-arm64.dmg"
   end
   on_intel do
-    sha256 "4595eb711209703abc1f5fa128be5718dda35d96d75642cb7ffa7bdaf0147a59"
+    sha256 "effd0fc8100db960f692e7228b5c86ce544d47383f6650f3cbc7054a15103021"
     url "https://github.com/kemzang/Arclio/releases/download/v#{version}/Arclio-mac-x64.dmg"
   end
 
